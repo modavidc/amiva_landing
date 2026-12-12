@@ -1,6 +1,7 @@
 ---
 // Funciones del brief, con un solo iPhone fijo que cambia de pantalla según la función elegida.
 // El marco no se mueve: solo cambia la pantalla (patrón de tryoutlayr.com).
+// En desktop la sección se queda fija y el scroll va pasando las funciones (scrollytelling).
 import Section from '../ui/Section.astro';
 import Icon from '../ui/Icon.astro';
 import IPhone from '../device/IPhone.astro';
@@ -17,6 +18,7 @@ const f = home[lang].features;
 const SCREENS = { participation: ParticipationScreen, engagement: ActivityScreen, activities: EventsScreen, health: HealthScreen, multi: PersonScreen, assistant: AiScreen } as const;
 ---
 <Section id={f.id} title={f.title} lead={f.lead}>
+    <div class="track" data-track style={`--n:${f.items.length}`}>
     <div class="feats" data-feats>
         <div class="phone-col">
             <IPhone width={320} class="feat-phone" label={f.phoneLabel}>
@@ -52,6 +54,7 @@ const SCREENS = { participation: ParticipationScreen, engagement: ActivityScreen
             ))}
         </div>
     </div>
+    </div>
     {f.seeAll && <p class="see-all"><a href={f.seeAll.href}>{f.seeAll.label} <Icon name="arrow-right" size={16} /></a></p>}
 </Section>
 
@@ -63,6 +66,10 @@ const SCREENS = { participation: ParticipationScreen, engagement: ActivityScreen
         const list = root.querySelector<HTMLElement>('[data-list]')!;
         const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
         const mobile = matchMedia('(max-width: 959px)');
+        // Fijado por scroll solo en pantallas anchas y con altura suficiente para la lista y el teléfono.
+        const pinMQ = matchMedia('(min-width: 960px) and (min-height: 760px)');
+        const track = root.parentElement as HTMLElement;
+        const pinned = () => pinMQ.matches && getComputedStyle(root).position === 'sticky';
         let current = 0;
         let timer = 0;
         // Los números de la pantalla que entra cuentan desde cero, como en Salud de iOS.
@@ -111,13 +118,19 @@ const SCREENS = { participation: ParticipationScreen, engagement: ActivityScreen
             clearTimeout(timer);
             root.style.setProperty('--auto', `${AUTO}ms`);
             tabs.forEach((t) => t.classList.remove('is-running'));
-            if (reduce || !visible) return;
+            if (reduce || !visible || pinned()) return;
             void tabs[current].offsetWidth;
             tabs[current].classList.add('is-running');
             timer = window.setTimeout(() => show(current + 1), AUTO);
         };
         tabs.forEach((t, i) => {
-            t.addEventListener('click', () => show(i, true));
+            t.addEventListener('click', () => {
+                if (!pinned()) return show(i, true);
+                // Con la sección fijada, elegir una función es ir a su tramo del scroll.
+                const total = track.offsetHeight - root.offsetHeight;
+                const top = track.getBoundingClientRect().top + scrollY - parseFloat(getComputedStyle(root).top);
+                scrollTo({ top: top + ((i + 0.02) / tabs.length) * total, behavior: reduce ? 'auto' : 'smooth' });
+            });
             t.addEventListener('keydown', (e) => {
                 const k = e.key;
                 if (!['ArrowDown', 'ArrowUp', 'ArrowLeft', 'ArrowRight'].includes(k)) return;
@@ -141,6 +154,22 @@ const SCREENS = { participation: ParticipationScreen, engagement: ActivityScreen
             }, 120);
         }, { passive: true });
         tabs.forEach((t, k) => (t.tabIndex = k === 0 ? 0 : -1));
+
+        // El avance de cada función lo marca el scroll, no un temporizador.
+        let raf = 0;
+        const onScroll = () => {
+            raf = 0;
+            if (!pinned()) return;
+            const total = track.offsetHeight - root.offsetHeight;
+            const stickTop = parseFloat(getComputedStyle(root).top);
+            const prog = Math.min(0.9999, Math.max(0, (stickTop - track.getBoundingClientRect().top) / total));
+            const i = Math.floor(prog * tabs.length);
+            if (i !== current) show(i);
+            tabs.forEach((t, k) => t.style.setProperty('--p', String(k === i ? prog * tabs.length - i : 0)));
+        };
+        addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(onScroll); }, { passive: true });
+        pinMQ.addEventListener('change', () => { onScroll(); restart(); });
+        onScroll();
     }
 </script>
 
@@ -199,6 +228,18 @@ const SCREENS = { participation: ParticipationScreen, engagement: ActivityScreen
         .feat:not(.is-active) .verdict { color: var(--ink-3); font-weight: 500; }
         .more { grid-template-rows: 0fr; transition: grid-template-rows 0.45s var(--ease); }
         .feat.is-active .more { grid-template-rows: 1fr; }
+    }
+    /* Scrollytelling: la pista es alta y la sección queda fija mientras el scroll pasa por las 6 funciones. */
+    @media (min-width: 960px) and (min-height: 760px) {
+        .track { height: calc(100vh - 88px + (var(--n) - 1) * 60vh); }
+        .feats { position: sticky; top: 88px; height: calc(100vh - 88px); align-items: center; align-content: center; }
+        .phone-col { position: static; }
+        .list { gap: 2px; }
+        .feat { padding: var(--space-3) var(--space-6); gap: 2px; }
+        .feat:not(.is-active) .num { display: none; }
+        .feat.is-active { padding-block: var(--space-4); }
+        .progress { transform: scaleX(var(--p, 0)); transition: transform 0.1s linear; }
+        .feat.is-running .progress { animation: none; }
     }
     @media (prefers-reduced-motion: reduce) {
         .screen, .screen.is-active, .more { transition: none; }
