@@ -11,7 +11,7 @@ export interface HomeCopy {
         items: { id: string; title: string; verdict: string; body: string; points: string[] }[];
         seeAll?: { href: string; label: string };
     };
-    how: { id: string; title: string; lead: string; steps: { title: string; body: string }[]; note: string };
+    how: { id: string; title: string; lead: string; caseTitle: string; caseBody: string; phoneLabel: string; note: string };
     ai: {
         id: string; title: string; lead: string; phoneLabel: string;
         points: { title: string; body: string }[];
@@ -33,9 +33,9 @@ const en: HomeCopy = {
         description: 'Understand your communities, not just your messages. AMIVA analyzes exported WhatsApp groups on your phone: participation, engagement, activities and community health, plus an optional AI assistant. iPhone and Android, no account.',
     },
     hero: {
-        titleLead: 'Understand your communities,',
-        titleMark: 'not just your messages.',
-        lead: 'Community intelligence for WhatsApp groups. Understand participation, discover activities, track engagement and ask AI about your communities.',
+        titleLead: 'See who participates,',
+        titleMark: 'what’s planned, and who went quiet.',
+        lead: 'AMIVA turns WhatsApp chat exports into participation, activity and engagement reports on your phone.',
         trust: ['No account needed', 'No bots in your groups', 'Local-first analytics'],
         phoneLabel: 'AMIVA on an iPhone: the group "Grade 3B Parents" with health 78 out of 100, 38 active, 11 at risk and 7 inactive members, and silence alerts for Juan, Lucía and Tomás.',
     },
@@ -71,15 +71,11 @@ const en: HomeCopy = {
     },
     how: {
         id: 'how-it-works',
-        title: 'From conversations to community insights.',
-        lead: 'AMIVA works with WhatsApp’s own export. Nothing to add to the group.',
-        steps: [
-            { title: 'Export your WhatsApp conversation', body: 'In the group, tap its name, then Export chat and Without media.' },
-            { title: 'Import it into AMIVA', body: 'Choose AMIVA in the share sheet, or open the .txt or .zip from the app.' },
-            { title: 'Analyze your community locally', body: 'The analysis runs on your phone. It works in airplane mode.' },
-            { title: 'Explore analytics and insights', body: 'Participation, engagement, activities and health, for each group and across groups, with the period each analysis covers.' },
-            { title: 'Ask AMIVA AI about your communities', body: 'Optional, with your permission. It sends statistics from your analysis, with names replaced, to a cloud AI provider.' },
-        ],
+        title: 'See what AMIVA finds in a group export.',
+        lead: 'AMIVA reads the WhatsApp chat export on your phone and organizes dates, confirmations and recurring topics into a reviewable timeline.',
+        caseTitle: 'A group’s plans, in one timeline',
+        caseBody: 'Events are marked as proposed, confirmed or past. Check the source messages before sharing details or acting on an item.',
+        phoneLabel: 'Illustrative AMIVA events screen showing a group timeline with proposals and confirmations.',
         note: 'No bots. No account needed. No need to change how your community communicates.',
     },
     ai: {
@@ -153,9 +149,9 @@ const es: HomeCopy = {
         description: 'Entiende tus comunidades, no solo tus mensajes. AMIVA analiza en tu teléfono la exportación de tus grupos de WhatsApp: participación, desconexión, actividades y salud de la comunidad, con un asistente de IA opcional. iPhone y Android, sin cuenta.',
     },
     hero: {
-        titleLead: 'Entiende tus comunidades,',
-        titleMark: 'no solo tus mensajes.',
-        lead: 'Inteligencia comunitaria para grupos de WhatsApp. Entiende la participación, descubre actividades, sigue el compromiso de tu gente y pregúntale a la IA sobre tus comunidades.',
+        titleLead: 'Mira quién participa,',
+        titleMark: 'qué se organiza y quién dejó de escribir.',
+        lead: 'AMIVA convierte las exportaciones de WhatsApp en reportes de participación, actividades y compromiso en tu teléfono.',
         trust: ['Sin cuenta obligatoria', 'Sin bots en tus grupos', 'Analítica local primero'],
         phoneLabel: 'AMIVA en un iPhone: el grupo Padres 3.º B con salud 78 de 100, 38 activos, 11 en riesgo y 7 inactivos, y alertas de silencio de Juan, Lucía y Tomás.',
     },
@@ -191,15 +187,11 @@ const es: HomeCopy = {
     },
     how: {
         id: 'como-funciona',
-        title: 'De las conversaciones a entender tu comunidad.',
-        lead: 'AMIVA usa la exportación que WhatsApp ya trae. No hay que agregar nada al grupo.',
-        steps: [
-            { title: 'Exporta el chat de WhatsApp', body: 'En el grupo, toca el nombre, luego Exportar chat y Sin archivos.' },
-            { title: 'Ábrelo con AMIVA', body: 'Elige AMIVA en el menú de compartir, o abre el .txt o .zip desde la app.' },
-            { title: 'Analiza tu comunidad en el teléfono', body: 'El análisis corre en tu celular. Funciona en modo avión.' },
-            { title: 'Explora el análisis', body: 'Participación, compromiso, actividades y salud, de cada grupo y entre grupos, con el período que cubre cada análisis.' },
-            { title: 'Pregúntale a AMIVA AI', body: 'Opcional y con tu permiso. Envía estadísticas de tu análisis, con los nombres cambiados, a un proveedor de IA en la nube.' },
-        ],
+        title: 'Mira qué encuentra AMIVA en una exportación.',
+        lead: 'AMIVA lee la exportación del chat en tu teléfono y organiza fechas, confirmaciones y temas recurrentes en una línea de tiempo que puedes revisar.',
+        caseTitle: 'Los planes del grupo, en una línea de tiempo',
+        caseBody: 'Los eventos aparecen como propuestos, confirmados o pasados. Revisa los mensajes de origen antes de compartir detalles o actuar.',
+        phoneLabel: 'Pantalla ilustrativa de actividades de AMIVA con una línea de tiempo y confirmaciones.',
         note: 'Sin bots. Sin cuenta obligatoria. Sin cambiar cómo se comunica tu comunidad.',
     },
     ai: {
