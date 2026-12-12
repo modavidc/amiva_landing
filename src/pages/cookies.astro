@@ -1,0 +1,24 @@
+---
+import LegalLayout from '../layouts/LegalLayout.astro';
+import { CONTACT_EMAIL } from '../config';
+// Versión en inglés de /es/cookies. Si cambia una, cambia la otra.
+---
+<LegalLayout
+    title="Cookie policy"
+    description="The AMIVA website uses no tracking cookies, analytics or third-party services. Neither does the app."
+    updated="December 12, 2026"
+    lead="This policy is short because there isn’t much to tell."
+>
+    <h2>On this website</h2>
+    <p><strong>We don’t use cookies.</strong> We also don’t use analytics, advertising pixels, tracking social buttons, or fonts and scripts loaded from other domains. That’s why you won’t see a banner asking for permission.</p>
+    <p>If we ever add something that uses cookies or measures visits, we’ll explain it here and, where required, ask for your consent first.</p>
+
+    <h2>Links to other sites</h2>
+    <p>The download buttons go to the App Store and Google Play, and some links go to other sites. Those services may use their own cookies under their own policies. They only load if you click.</p>
+
+    <h2>In the app</h2>
+    <p>The app uses no cookies or tracking technologies. It stores your analyses and preferences in the phone’s private app storage, which only it can read.</p>
+
+    <h2>Contact</h2>
+    <p>Questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+</LegalLayout>

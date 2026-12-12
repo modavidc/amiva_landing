@@ -14,9 +14,30 @@ export function localePath(lang: Lang, path: string): string {
 }
 
 /** Páginas que existen en los dos idiomas, para el selector y hreflang. */
+// Artículos de ayuda: slug en inglés → slug en español.
+export const HELP_PAIRS: Record<string, string> = {
+    'getting-started': 'primeros-pasos',
+    'export-a-chat': 'importar-chat',
+    'analysis-and-stats': 'analisis-estadisticas',
+    'events-and-calls': 'eventos-convocatorias',
+    'sports-groups': 'grupos-deportivos',
+    'export-and-share': 'exportar-compartir',
+    'privacy-and-security': 'privacidad-seguridad',
+    'account-and-cost': 'cuenta-suscripcion',
+    'common-errors': 'errores-comunes',
+};
+
 export const PAGE_PAIRS: { en: string; es: string }[] = [
     { en: '/', es: '/es/' },
+    { en: '/features', es: '/es/features' },
+    { en: '/faq', es: '/es/faq' },
+    { en: '/changelog', es: '/es/changelog' },
+    { en: '/contact', es: '/es/contacto' },
     { en: '/privacy', es: '/es/privacidad' },
+    { en: '/terms', es: '/es/terminos' },
+    { en: '/cookies', es: '/es/cookies' },
+    { en: '/help', es: '/es/ayuda' },
+    ...Object.entries(HELP_PAIRS).map(([en, es]) => ({ en: `/help/${en}`, es: `/es/ayuda/${es}` })),
 ];
 
 export function alternateFor(pathname: string): { en?: string; es?: string } {
@@ -45,16 +66,19 @@ export const ui = {
             { title: 'Product', links: [
                 { href: '/#features', label: 'Features' },
                 { href: '/#ai', label: 'AMIVA AI' },
-                { href: '/#how-it-works', label: 'How it works' },
+                { href: '/features', label: 'Everything it measures' },
+                { href: '/changelog', label: 'What’s new' },
             ] },
             { title: 'Help', links: [
-                { href: '/es/ayuda/importar-chat', label: 'How to export a chat (Spanish)' },
-                { href: '/es/faq', label: 'FAQ (Spanish)' },
-                { href: '/es/contacto', label: 'Contact' },
+                { href: '/help', label: 'Help center' },
+                { href: '/faq', label: 'FAQ' },
+                { href: '/help/export-a-chat', label: 'How to export a chat' },
+                { href: '/contact', label: 'Contact' },
             ] },
             { title: 'Legal', links: [
                 { href: '/privacy', label: 'Privacy' },
-                { href: '/es/terminos', label: 'Terms (Spanish)' },
+                { href: '/terms', label: 'Terms' },
+                { href: '/cookies', label: 'Cookies' },
             ] },
         ],
         madeBy: 'Made by',

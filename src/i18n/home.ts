@@ -58,6 +58,7 @@ const en: HomeCopy = {
         title: 'Everything happening in your community, in perspective.',
         lead: 'Each screen answers a concrete question with a name, a number or a date, and every finding links back to the message it came from.',
         tabsLabel: 'Features',
+        seeAll: { href: '/features', label: 'See everything it measures' },
         phoneLabel: 'AMIVA screens for each feature, with fictional data.',
         items: [
             { id: 'participation', title: 'Participation', verdict: 'Ana starts 4 out of 10 conversations.', body: 'Understand who participates and how: messages, who starts conversations, who gets mentioned and how fast people reply.', points: ['Member directory and ranking', 'Who starts and who replies', 'Each person’s trend over time'] },

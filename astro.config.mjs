@@ -4,7 +4,8 @@ import sitemap from '@astrojs/sitemap';
 import { SITE } from './src/config.ts';
 
 // Las páginas en español vivían en la raíz hasta que la web pasó a inglés (/) y español (/es/).
-const moved = ['features', 'faq', 'contacto', 'changelog', 'privacidad', 'terminos', 'cookies', 'ayuda'];
+// features, faq, changelog y cookies ahora son las páginas en inglés; solo se redirigen las rutas con nombre en español.
+const moved = ['contacto', 'privacidad', 'terminos', 'ayuda'];
 const helpSlugs = ['analisis-estadisticas', 'cuenta-suscripcion', 'errores-comunes', 'eventos-convocatorias', 'exportar-compartir', 'grupos-deportivos', 'importar-chat', 'primeros-pasos', 'privacidad-seguridad'];
 
 // https://astro.build/config

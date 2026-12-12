@@ -15,25 +15,23 @@ Todo lo que ves en un análisis se calcula a partir de los mensajes del archivo 
 - **Tiempo de respuesta:** cuánto tarda en promedio cada persona en contestar.
 - **Mensajes eliminados y editados**, archivos y enlaces compartidos (por tipo: YouTube, Instagram, TikTok, Spotify y otros).
 
-## Clasificación de actividad
+## Compromiso
 
-Cada miembro recibe una etiqueta según cómo participa:
+Cada persona recibe un estado:
 
-- **Activo:** escribe con regularidad.
-- **Activo en eventos:** confirma en las convocatorias, pero casi no conversa.
-- **Esporádico:** escribe muy poco comparado con el promedio del grupo.
-- **Observador silencioso:** lo mencionan, pero casi no escribe.
-- **Inactivo:** no ha escrito en los últimos 30 días del chat.
+- **Activo:** escribió en los últimos 14 días.
+- **En riesgo:** no escribe hace 15 a 30 días.
+- **Inactivo:** no escribe hace más de 30 días.
 
 Los días se cuentan hasta el último mensaje del archivo, no hasta hoy. Si exportaste hace un mes, exporta de nuevo para ver la situación actual.
 
+Las **alertas de silencio** marcan a quienes participaban y dejaron de escribir. Es una señal, no un veredicto: AMIVA ve quién escribe, no quién lee ni quién va a las actividades. La decisión es tuya.
+
 ## Salud del grupo
 
-- **Puntaje de 0 a 100:** resume qué tan repartida está la participación y cuánto se mueve el grupo.
-- **Semáforo:** verde (activos), amarillo (en riesgo) y rojo (inactivos).
-- **Alertas de silencio:** personas que participaban y dejaron de escribir.
-- **Quienes dejaron de escribir:** personas que participaban y ya no escriben. Es una señal, no un veredicto: AMIVA ve quién escribe, no quién lee ni quién va a las actividades. La decisión es tuya.
-- **Tendencia:** si la actividad del grupo sube o baja.
+- **Puntaje de 0 a 100:** sale de cuántos están activos, cuántos se quedaron callados y qué tan repartida está la participación.
+- **Tendencia:** si la actividad del grupo sube o baja, y el cambio desde el análisis anterior.
+- **Objetivos:** para qué es el grupo (por ejemplo, "al menos 18 en cada partido"), con su avance medido en el chat. AMIVA AI puede sugerir los primeros; tú los apruebas.
 
 ## Actividad en el tiempo
 
@@ -48,7 +46,7 @@ Los días se cuentan hasta el último mensaje del archivo, no hasta hoy. Si expo
 
 ## Historial, notas y búsqueda
 
-- **Historial y comparación:** cada vez que reimportas un grupo, se guarda el análisis anterior.
+- **Historial:** cada importación de un grupo se guarda como un análisis aparte. Puedes compararlos y deshacer el último.
 - **Notas por miembro:** escribe recordatorios sobre una persona. Se guardan en tu teléfono.
 - **Búsqueda:** encuentra mensajes por texto.
-- **Miembro en varios grupos:** desde Perfil, ve cómo participa la misma persona en cada grupo donde aparece.
+- **Miembro en varios grupos:** en Comunidades, ve cómo participa la misma persona en cada grupo donde aparece.

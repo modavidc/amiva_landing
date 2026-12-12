@@ -1,0 +1,53 @@
+---
+import LegalLayout from '../layouts/LegalLayout.astro';
+import { CONTACT_EMAIL, SITE } from '../config';
+// Versión en inglés de /es/terminos. Si cambia una, cambia la otra.
+---
+<LegalLayout
+    title="Terms of use"
+    description="Terms for using AMIVA: what it is, how to use it responsibly and what to expect from its first versions."
+    updated="December 12, 2026"
+    lead="Clear rules for using AMIVA."
+>
+    <h2>What AMIVA is</h2>
+    <p>AMIVA is an app for iPhone and Android that analyzes, on your phone, the export of a WhatsApp group chat and shows you information to understand and run your community. It includes AMIVA AI, an optional assistant that uses cloud AI providers; its answers are guidance and can be wrong. It’s made by {SITE.maker}. Using it means you accept these terms.</p>
+
+    <h2>Who can use it</h2>
+    <p>AMIVA is for people 18 and older. The account is optional; if you create one, you’re responsible for the email you sign in with.</p>
+
+    <h2>First versions</h2>
+    <ul>
+        <li>AMIVA is in its first versions and is offered free, as is.</li>
+        <li>It may have bugs or imprecise calculations, and it may change with updates.</li>
+        <li>If we ever stop maintaining it, the installed app will keep working on your phone with the data you have.</li>
+        <li>If you send us feedback or ideas, we may use them to improve AMIVA with no obligation to compensate you.</li>
+    </ul>
+
+    <h2>Responsible use</h2>
+    <p>You agree to:</p>
+    <ul>
+        <li>Analyze only chats you have legitimate access to, such as groups you belong to.</li>
+        <li>Not use the results to harass, discriminate against, expose or harm other members.</li>
+        <li>Treat other people’s names and messages with care and follow the data protection laws that apply to you.</li>
+        <li>Think before sharing a report: a list of “inactive” members can hurt even when the numbers are right.</li>
+        <li>Not create fake accounts or abuse invitations to get extra AMIVA AI questions.</li>
+    </ul>
+
+    <h2>How to read the results</h2>
+    <p>AMIVA calculates from what is written in the exported chat. It doesn’t know what happens outside it: someone may take part a lot in person and show up as inactive. Labels, statuses and the health score are indicators to help you decide, not judgments about people. The decision, and the responsibility, are yours.</p>
+
+    <h2>Relationship with WhatsApp</h2>
+    <p>AMIVA is not affiliated with, associated with or endorsed by WhatsApp or Meta. It doesn’t connect to WhatsApp or use your account: it only reads files you export with the official feature.</p>
+
+    <h2>Ownership</h2>
+    <p>The app, its design and its code belong to {SITE.maker}. Your chats, notes and analyses are yours.</p>
+
+    <h2>Liability</h2>
+    <p>To the extent the law allows, we’re not liable for decisions you make based on the results, for loss of data stored on your phone, or for damages from using an early version.</p>
+
+    <h2>Cost</h2>
+    <p>AMIVA is free and has no in-app purchases. AMIVA AI questions can’t be bought. If paid features ever exist, they’ll be announced in advance with their own terms.</p>
+
+    <h2>Changes and contact</h2>
+    <p>We may update these terms. The date above shows the latest version. Questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. These terms are also available <a href="/es/terminos">in Spanish</a>.</p>
+</LegalLayout>

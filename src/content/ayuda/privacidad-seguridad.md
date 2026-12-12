@@ -30,19 +30,23 @@ En el almacenamiento interno de la app, en tu teléfono:
 - Los mensajes del chat, para la búsqueda y para recalcular.
 - Tus notas sobre miembros y tus preferencias (como el modo oscuro).
 
+## La cuenta opcional
+
+No necesitas cuenta. Si creas una, respalda solo cifras de cada grupo (conteos, salud, eventos, objetivos), nunca datos de una persona ni tus mensajes. Puedes descargar lo que guarda y borrarla desde la app.
+
 ## Lo que AMIVA no hace
 
-- No te pide cuenta. Si creas una, respalda solo cifras de cada grupo, nunca datos de una persona ni tus mensajes.
 - No se conecta a WhatsApp ni usa tu cuenta.
 - No entra al grupo ni manda mensajes.
 - No incluye publicidad, analytics ni rastreadores.
 
 ## Cómo borrar tus datos
 
-- **Un grupo:** en la pestaña Grupos, desliza el grupo y confirma.
-- **Todo:** desinstala la app. En Android también puedes borrar sus datos desde Ajustes → Apps → AMIVA → Almacenamiento → Borrar datos.
+- **Un grupo:** en Grupos, abre la configuración del grupo y bórralo.
+- **Todo lo del teléfono:** desinstala la app. En Android también puedes borrar sus datos desde Ajustes → Apps → AMIVA → Almacenamiento → Borrar datos.
+- **Tu cuenta:** bórrala desde tu perfil en la app.
 
-No hay copias en ningún otro lugar, así que lo que borras no se puede recuperar.
+Sin cuenta no hay copias en ningún otro lugar, así que lo que borras no se puede recuperar.
 
 ## El chat también es de los demás
 

@@ -1,21 +1,24 @@
 ---
 import Layout from './Layout.astro';
 import PageHero from '../components/PageHero.astro';
+import { langFromUrl } from '../i18n';
+const es = langFromUrl(Astro.url) === 'es';
+const links = es
+    ? [['/es/privacidad', 'Privacidad'], ['/es/terminos', 'Términos'], ['/es/cookies', 'Cookies']]
+    : [['/privacy', 'Privacy'], ['/terms', 'Terms'], ['/cookies', 'Cookies']];
 interface Props { title: string; description: string; updated: string; lead?: string }
 const { title, description, updated, lead } = Astro.props;
 ---
 <Layout title={title} description={description}>
     <PageHero eyebrow="Legal" title={title} lead={lead}>
-        <p class="updated">Última actualización: {updated}</p>
+        <p class="updated">{es ? 'Última actualización' : 'Last updated'}: {updated}</p>
     </PageHero>
     <div class="container legal">
         <article class="prose"><slot /></article>
-        <nav class="other" aria-label="Otras páginas legales">
+        <nav class="other" aria-label={es ? 'Otras páginas legales' : 'Other legal pages'}>
             <p class="title">Legal</p>
             <ul role="list">
-                <li><a href="/es/privacidad">Privacidad</a></li>
-                <li><a href="/es/terminos">Términos</a></li>
-                <li><a href="/es/cookies">Cookies</a></li>
+                {links.map(([h, l]) => <li><a href={h} aria-current={Astro.url.pathname.replace(/\/$/, '') === h ? 'page' : undefined}>{l}</a></li>)}
             </ul>
         </nav>
     </div>

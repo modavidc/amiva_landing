@@ -24,12 +24,12 @@ En chats cortos donde ningún día pasa de 12, AMIVA no puede saber si `3/5` es 
 
 - WhatsApp exporta lo que tienes en el teléfono. Si borraste mensajes o te uniste tarde al grupo, esos mensajes no están en el archivo.
 - Las reacciones y las encuestas no vienen en la exportación.
-- Si una persona cambió de número o de nombre, puede aparecer dos veces.
+- Si una persona cambió de número o de nombre, puede aparecer dos veces. Puedes unirlas a mano en el detalle de la persona: **Es la misma persona**.
 
 ## Algunos mensajes no cuentan
 
 AMIVA descarta los avisos del sistema ("se unió", "salió", "cambió el nombre del grupo"). En algunos casos puede descartar un mensaje normal que contiene esas palabras. Si ves algo raro, cuéntanos.
 
-## La app se cierra
+## Un chat muy grande tarda
 
-Con historiales muy largos, el análisis puede tardar o quedarse sin memoria en teléfonos con poca RAM. Cierra otras apps e intenta de nuevo. Si sigue pasando, [escríbenos](/es/contacto) con el modelo de tu teléfono.
+Con historiales largos, el análisis tarda más y corre con una barra de progreso que puedes cancelar. En teléfonos con poca memoria, cierra otras apps e intenta de nuevo. Si sigue pasando, [escríbenos](/es/contacto) con el modelo de tu teléfono.

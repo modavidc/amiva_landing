@@ -19,7 +19,7 @@ AMIVA trabaja con la función **Exportar chat** que WhatsApp ya trae. No se cone
 1. Abre el grupo en WhatsApp y toca el nombre del grupo arriba.
 2. Baja hasta el final y toca **Exportar chat**.
 3. Elige **Sin archivos**.
-4. En el menú de compartir elige **AMIVA**. También puedes guardar el `.zip` en Archivos y abrirlo desde la app.
+4. En el menú de compartir elige **AMIVA**. Si no aparece, desliza la fila de apps hasta el final, toca **Más** y actívala. También puedes guardar el `.zip` en Archivos y abrirlo desde la app.
 
 Las exportaciones de iPhone tienen un formato un poco distinto al de Android. Si un archivo no carga bien, [escríbenos](/es/contacto) y lo revisamos.
 
@@ -32,7 +32,7 @@ Las exportaciones de iPhone tienen un formato un poco distinto al de Android. Si
 
 ## Actualizar un grupo que ya analizaste
 
-Exporta el grupo de nuevo e impórtalo. AMIVA te pregunta si quieres actualizar el análisis existente y guarda el anterior en el historial para que puedas comparar.
+Exporta el grupo de nuevo e impórtalo. AMIVA reconoce el grupo por su nombre y sus miembros, te pide confirmar que es el mismo y guarda el análisis nuevo en su historial para que compares. Si importas dos veces el mismo archivo, te avisa que ya tienes ese análisis.
 
 ## Si algo falla
 

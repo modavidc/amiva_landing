@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import FaqList from '../components/FaqList.astro';
+import DownloadCta from '../components/DownloadCta.astro';
+import { faqsEn as faqs } from '../content/faq';
+---
+<Layout title="FAQ" description="Answers about AMIVA: whether WhatsApp can ban you, whether members find out, privacy, cost, accounts, iPhone and chat formats.">
+    <PageHero title="What admins ask." lead="If your question isn’t here, check the help center or write to us." />
+    <section class="container container--narrow body" aria-label="Questions">
+        <FaqList items={faqs} />
+        <p class="more">Looking for something more hands-on? Go to the <a href="/help">help center</a> or the guide to <a href="/help/export-a-chat">exporting a chat</a>.</p>
+    </section>
+    <DownloadCta />
+</Layout>
+<style>
+    .body { padding-block: var(--space-7) var(--space-6); }
+    .more { margin-top: var(--space-6); color: var(--ink-2); }
+    .more a { color: var(--green-700); font-weight: 600; }
+</style>

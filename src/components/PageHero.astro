@@ -1,13 +1,15 @@
 ---
+import { langFromUrl, localePath } from '../i18n';
+const lang = langFromUrl(Astro.url);
 interface Props { eyebrow?: string; title: string; lead?: string; crumbs?: { href: string; label: string }[] }
 const { eyebrow, title, lead, crumbs } = Astro.props;
 ---
 <header class="page-hero">
     <div class="container">
         {crumbs && (
-            <nav aria-label="Ruta" class="crumbs">
+            <nav aria-label={lang === 'es' ? 'Ruta' : 'Breadcrumb'} class="crumbs">
                 <ol role="list">
-                    <li><a href="/">Inicio</a></li>
+                    <li><a href={localePath(lang, '/')}>{lang === 'es' ? 'Inicio' : 'Home'}</a></li>
                     {crumbs.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
                 </ol>
             </nav>

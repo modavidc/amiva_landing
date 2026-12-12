@@ -5,15 +5,17 @@ order: 4
 icon: calendar
 ---
 
-AMIVA busca en el chat los mensajes que organizan algo: un partido, una reunión, una salida. Con eso arma la lista de eventos del grupo.
+AMIVA busca en el chat los mensajes que organizan algo: un partido, una reunión, una salida. Con eso arma la línea de tiempo de actividades del grupo.
 
 ## Qué detecta
 
-- **Eventos:** mensajes que convocan a algo, con fecha u hora, y las respuestas que los siguen.
+- **Eventos**, marcados como **propuestos**, **confirmados** o **pasados**. Una sugerencia que nadie confirmó queda como propuesta: AMIVA no la convierte en un hecho.
 - **Confirmaciones:** quién respondió que va y quién dijo que no. Quien nunca escribió en el chat no aparece, porque AMIVA solo ve a quienes escriben.
-- **Tasa de asistencia por persona:** en cuántas convocatorias confirmó cada miembro. AMIVA solo ve lo que se escribió: no sabe quién fue de verdad.
+- **Anuncios y compromisos:** cambios de horario, instrucciones y cosas que alguien dijo que haría ("yo llevo las pelotas").
 - **Patrones de recordatorios:** a quién hay que mencionar seguido para que responda.
-- **Preguntas frecuentes:** preguntas que se repiten en el grupo, como la dirección o la hora.
+- **Preguntas que se repiten:** como la dirección o la hora.
+
+Cada hallazgo te lleva al mensaje del que salió, para que lo revises.
 
 ## Para que detecte mejor
 
