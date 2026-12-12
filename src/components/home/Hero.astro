@@ -1,8 +1,7 @@
 ---
 import Icon from '../ui/Icon.astro';
 import IPhone from '../device/IPhone.astro';
-import GroupScreen from '../app/GroupScreen.astro';
-import { langFromUrl, ui } from '../../i18n';
+import { langFromUrl } from '../../i18n';
 import { home } from '../../i18n/home';
 const lang = langFromUrl(Astro.url);
 const hero = home[lang].hero;
@@ -23,8 +22,18 @@ import StoreBadges from '../ui/StoreBadges.astro';
         </div>
 
         <div class="visual">
-            <IPhone width={320} class="hero-phone" label={hero.phoneLabel}><GroupScreen /></IPhone>
-            <p class="illustration-note">{ui[lang].illustration}</p>
+            <div class="product-stage">
+                <div class="peek peek--communities" aria-hidden="true">
+                    <IPhone width={190} label=""><img src="/images/product/communities.webp" alt="" loading="eager" /></IPhone>
+                </div>
+                <div class="peek peek--home" aria-hidden="true">
+                    <IPhone width={190} label=""><img src="/images/product/home.webp" alt="" loading="eager" /></IPhone>
+                </div>
+                <IPhone width={300} class="hero-phone" label={hero.phoneLabel}>
+                    <img src="/images/product/activity.webp" alt="" loading="eager" />
+                </IPhone>
+            </div>
+            <p class="illustration-note">{lang === 'es' ? 'Capturas reales de AMIVA con datos ficticios.' : 'Real AMIVA screenshots with fictional demo data.'}</p>
         </div>
     </div>
 </section>
@@ -53,6 +62,22 @@ import StoreBadges from '../ui/StoreBadges.astro';
     .trust :global(svg) { color: var(--green-600); }
 
     .visual { position: relative; display: grid; justify-items: center; order: -1; }
+    .product-stage { position: relative; display: grid; place-items: center; width: min(100%, 440px); min-height: 700px; perspective: 1200px; }
+    .product-stage :global(.iphone) { grid-area: 1 / 1; transition: transform 500ms var(--ease), box-shadow 500ms var(--ease); }
+    .product-stage :global(.iphone img) { width: 100%; height: 100%; object-fit: cover; }
+    .product-stage :global(.iphone.hero-phone) { z-index: 2; animation: product-enter 800ms var(--ease) 150ms both; }
+    .peek { position: absolute; z-index: 1; animation: product-enter 850ms var(--ease) both; }
+    .peek--communities { left: 0; top: 12%; animation-delay: 0ms; }
+    .peek--home { right: 0; bottom: 10%; animation-delay: 220ms; }
+    .peek--communities :global(.iphone) { transform: rotate(-8deg) scale(0.88); }
+    .peek--home :global(.iphone) { transform: rotate(8deg) scale(0.88); }
+    .product-stage:hover :global(.iphone.hero-phone) { transform: translateY(-5px) rotate(-1deg); }
+    .product-stage:hover .peek--communities :global(.iphone) { transform: translate(-4px, 2px) rotate(-10deg) scale(0.9); }
+    .product-stage:hover .peek--home :global(.iphone) { transform: translate(4px, -2px) rotate(10deg) scale(0.9); }
+    @keyframes product-enter {
+        from { opacity: 0; translate: 0 20px; }
+        to { opacity: 1; translate: 0 0; }
+    }
 
     @media (max-width: 599px) {
         .ctas :global(.btn) { flex: 1 1 100%; }
@@ -61,5 +86,15 @@ import StoreBadges from '../ui/StoreBadges.astro';
         .grid { grid-template-columns: 1.15fr 0.85fr; gap: var(--space-7); }
         .visual { order: 0; }
     }
-    @media (max-width: 380px) { .visual :global(.iphone) { --w: 272 !important; } }
+    @media (max-width: 599px) {
+        .product-stage { width: 100vw; min-height: 610px; margin-inline: calc(50% - 50vw); }
+        .product-stage :global(.iphone.hero-phone) { --w: 272 !important; }
+        .peek--communities { left: 2%; top: 14%; }
+        .peek--home { right: 2%; bottom: 12%; }
+        .peek :global(.iphone) { --w: 148 !important; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .product-stage :global(.iphone.hero-phone), .peek { animation: none; }
+        .product-stage :global(.iphone), .peek :global(.iphone) { transition: none; }
+    }
 </style>

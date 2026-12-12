@@ -37,7 +37,7 @@ const en: HomeCopy = {
         titleMark: 'WhatsApp groups.',
         lead: 'See who participates, what’s planned, and who went quiet, using a chat export on your phone.',
         trust: ['No account needed', 'No bots in your groups', 'Local-first analytics'],
-        phoneLabel: 'AMIVA on an iPhone: the group "Grade 3B Parents" with health 78 out of 100, 38 active, 11 at risk and 7 inactive members, and silence alerts for Juan, Lucía and Tomás.',
+        phoneLabel: 'AMIVA on an iPhone showing the Activity feed with an event found in a fictional WhatsApp group export.',
     },
     problem: {
         title: 'Your community has a lot to say. Are you keeping up?',
@@ -153,7 +153,7 @@ const es: HomeCopy = {
         titleMark: 'grupos de WhatsApp.',
         lead: 'Mira quién participa, qué se organiza y quién dejó de escribir, desde una exportación que analizas en tu teléfono.',
         trust: ['Sin cuenta obligatoria', 'Sin bots en tus grupos', 'Analítica local primero'],
-        phoneLabel: 'AMIVA en un iPhone: el grupo Padres 3.º B con salud 78 de 100, 38 activos, 11 en riesgo y 7 inactivos, y alertas de silencio de Juan, Lucía y Tomás.',
+        phoneLabel: 'AMIVA en un iPhone mostrando Actividad, con un evento detectado en la exportación de un grupo ficticio de WhatsApp.',
     },
     problem: {
         title: 'Tu comunidad tiene mucho que decir. ¿Estás al día?',
