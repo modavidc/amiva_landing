@@ -1,24 +1,26 @@
 ---
-// Barra de pestañas de la app: Grupos, Importar y Perfil (las de la app real).
-interface Props { active?: 'grupos' | 'importar' | 'perfil' }
+// Barra de pestañas de la app: Inicio, Grupos, Comunidades, Actividad y AMIVA AI.
+// Importar no es pestaña: entra por Compartir de WhatsApp y por el + de Grupos.
+interface Props { active?: 'inicio' | 'grupos' | 'comunidades' | 'actividad' | 'ai' }
 const { active = 'grupos' } = Astro.props;
 import { langFromUrl } from '../../i18n';
 import { screens } from '../../i18n/screens';
-const s = screens[langFromUrl(Astro.url)];
-
+const t = screens[langFromUrl(Astro.url)].tabs;
+const icon = (d: string) => `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const tabs = [
+    ['inicio', t.home, icon('<path d="M3.5 10.5 12 3.5l8.5 7V20a1 1 0 0 1-1 1H15v-6.5H9V21H4.5a1 1 0 0 1-1-1Z"/>')],
+    ['grupos', t.groups, icon('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14c2.6 0 4.5 1.8 4.5 4.6"/>')],
+    ['comunidades', t.communities, icon('<circle cx="12" cy="6.5" r="3"/><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M10.4 9.1 7.1 14M13.6 9.1l3.3 4.9M8.5 16.5h7"/>')],
+    ['actividad', t.activity, icon('<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/>')],
+] as const;
 ---
 <nav class="app-tabbar">
-    <span class:list={['app-tab', { on: active === 'grupos' }]}>
-        <svg width="30" height="26" viewBox="0 0 30 26" fill="currentColor"><circle cx="15" cy="8" r="5"/><path d="M5.5 23c0-5 4.3-8.5 9.5-8.5s9.5 3.5 9.5 8.5Z"/><circle cx="5.5" cy="10.5" r="3.4" opacity=".7"/><circle cx="24.5" cy="10.5" r="3.4" opacity=".7"/><path d="M0 22c0-3.4 2.3-5.8 5.6-5.8 1 0 1.9.2 2.6.6A10 10 0 0 0 4.4 23H0Zm30 0c0-3.4-2.3-5.8-5.6-5.8-1 0-1.9.2-2.6.6a10 10 0 0 1 3.8 6.2H30Z" opacity=".7"/></svg>
-        {s.tabs.groups}
-    </span>
-    <span class:list={['app-tab', { on: active === 'importar' }]}>
-        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3v13m-5-5 5 5 5-5"/><path d="M4 16v4a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-4"/></svg>
-        {s.tabs.import}
-    </span>
-    <span class:list={['app-tab', { on: active === 'perfil' }]}>
-        <svg width="26" height="26" viewBox="0 0 26 26" fill="currentColor"><path d="M13 1a12 12 0 1 0 0 24 12 12 0 0 0 0-24Zm0 5a4.3 4.3 0 1 1 0 8.6A4.3 4.3 0 0 1 13 6Zm0 17a9.9 9.9 0 0 1-7.4-3.3c1.3-2 4.2-3.3 7.4-3.3s6.1 1.3 7.4 3.3A9.9 9.9 0 0 1 13 23Z"/></svg>
-        {s.tabs.profile}
+    {tabs.map(([id, label, svg]) => (
+        <span class:list={['app-tab', { on: active === id }]}><Fragment set:html={svg} />{label}</span>
+    ))}
+    <span class:list={['app-tab', 'app-tab--ai', { on: active === 'ai' }]}>
+        <span class="app-tab-ai"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2Z"/></svg></span>
+        {t.ai}
     </span>
 </nav>
 <span class="app-home"></span>

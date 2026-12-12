@@ -83,3 +83,18 @@ Decisión del 2026-12-12: sin MVP, la v1 sale con el mapa completo. La web ya lo
 - ❌ Cada hallazgo lleva al mensaje del que salió (eventos, alertas, preguntas).
 - 🟡 Período cubierto por el análisis visible en el grupo.
 - ✅ Analítica en modo avión, sin cuenta.
+
+**Navegación** (decisiones en `.agents/product-decisions.md`, prototipo en el artifact "Prototipo de AMIVA")
+- ❌ 5 pestañas: Inicio, Grupos, Comunidades, Actividad, AMIVA AI. Importar por Compartir y por el + de Grupos.
+- ❌ Avatar en cada pestaña que abre "Tú": cuenta, créditos, invitar, objetivos, novedades, ajustes.
+
+**Cuenta y créditos**
+- ❌ Bienvenida sin pedir cuenta; cuenta opcional con Apple, Google o correo con código.
+- ❌ El servidor guarda solo cifras de cada grupo; descargar datos y borrar cuenta desde la app.
+- ❌ AMIVA AI con 5 preguntas al día sin cuenta, 10 con cuenta y bolsa de créditos ganados.
+- ❌ Invitar: 15 para el referido al crear su cuenta, 15 para quien invita cuando analiza su primer grupo; App Attest y Play Integrity.
+
+**Objetivos y corridas**
+- ❌ Configuración del grupo y objetivos sugeridos por AMIVA AI (o plantillas sin IA).
+- ❌ Cada importación como corrida con historial y "¿Es el mismo grupo?"; deshacer la última.
+- ❌ "¿Cuál eres tú?" al primer análisis de un grupo.

@@ -17,10 +17,11 @@ Astro 6, sitio estático. Se despliega con Docker + Traefik mediante `.github/wo
 
 ## Reglas duras
 - Cero datos inventados: nada de métricas, ratings, testimonios ni social proof que no existan.
+- Las decisiones de la v1 (cuenta opcional, créditos, referidos, objetivos, corridas, idioma) están en `.agents/product-decisions.md`. Se pueden cambiar; si cambian, se actualizan ahí.
 - El producto lo define `.agents/product-brief.md` (Community Intelligence, analítica local + AMIVA AI en la nube). Si algo choca con el brief, gana el brief.
 - AMIVA AI se describe siempre con su transparencia: usa proveedores de IA en la nube, necesita internet y puede enviar contexto de la comunidad. Sin promesas de IA genéricas.
 - Sin precios ni planes. La app es gratis. El CTA es descargarla: botones de App Store y Google Play (`StoreBadges`).
-- La privacidad describe lo que hace la app: analítica local primero y AI opcional en la nube, sin cuentas, sin rastreo. Nunca afirmar que todo el procesamiento es local ("nunca salen de tu teléfono", "100% local", "sin servidores"). La web tampoco carga trackers, analytics ni cookies de terceros.
+- La privacidad describe lo que hace la app: analítica local primero y AI opcional en la nube, sin cuenta obligatoria (la cuenta opcional respalda solo cifras de cada grupo), sin rastreo. Nunca afirmar que todo el procesamiento es local ("nunca salen de tu teléfono", "100% local", "sin servidores"). La web tampoco carga trackers, analytics ni cookies de terceros.
 - No inventar capturas de la app: usar las reales o mockups HTML/CSS claramente ilustrativos.
 - Sin formularios con backend. Los enlaces de las tiendas y el contacto salen de `src/config.ts` (`APP_STORE_URL`, `PLAY_STORE_URL`, `CONTACT_EMAIL`).
 - La web presenta a Amiva como producto disponible (v0.1), no como beta ni con "testers".

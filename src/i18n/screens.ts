@@ -3,7 +3,7 @@ import type { Lang } from './index';
 
 const en = {
     group: 'Grade 3B Parents',
-    tabs: { groups: 'Groups', import: 'Import', profile: 'Profile' },
+    tabs: { home: 'Home', groups: 'Groups', communities: 'Communities', activity: 'Activity', ai: 'AMIVA AI' },
     hero: {
         meta: '56 participants · 4,287 messages',
         range: 'Last 30 days',
@@ -89,7 +89,7 @@ type Screens = typeof en;
 
 const es: Screens = {
     group: 'Padres 3.º B',
-    tabs: { groups: 'Grupos', import: 'Importar', profile: 'Perfil' },
+    tabs: { home: 'Inicio', groups: 'Grupos', communities: 'Comunidades', activity: 'Actividad', ai: 'AMIVA AI' },
     hero: {
         meta: '56 participantes · 4.287 mensajes',
         range: 'Últimos 30 días',

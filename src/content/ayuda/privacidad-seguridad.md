@@ -32,7 +32,7 @@ En el almacenamiento interno de la app, en tu teléfono:
 
 ## Lo que AMIVA no hace
 
-- No te pide cuenta, correo ni teléfono.
+- No te pide cuenta. Si creas una, respalda solo cifras de cada grupo, nunca datos de una persona ni tus mensajes.
 - No se conecta a WhatsApp ni usa tu cuenta.
 - No entra al grupo ni manda mensajes.
 - No incluye publicidad, analytics ni rastreadores.
