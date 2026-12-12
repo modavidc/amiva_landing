@@ -51,7 +51,7 @@ Decisión del 2026-12-12: sin MVP, la v1 sale con el mapa completo. La web ya lo
 **Marca e idioma**
 - 🟡 Nombre e ícono AMIVA (rama `feat/rediseno-inicio-amiva`).
 - ❌ Proyecto iOS y Share Extension ("compartir con AMIVA" en iPhone).
-- ❌ Interfaz en inglés (la web en inglés avisa por ahora que la app está en español).
+- ❌ Interfaz en inglés y lectura de exportaciones en inglés (la web ya dice que la app sale en inglés y español).
 
 **Participación**
 - ✅ Ranking, quién inicia, menciones, tiempo de respuesta, detalle por persona.
