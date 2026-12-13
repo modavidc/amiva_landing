@@ -30,13 +30,13 @@ export interface HomeCopy {
 const en: HomeCopy = {
     meta: {
         title: 'AMIVA: community intelligence for WhatsApp groups',
-        description: 'Understand your communities, not just your messages. AMIVA analyzes exported WhatsApp groups on your phone: participation, engagement, activities and community health, plus an optional AI assistant. iPhone and Android, no account.',
+        description: 'Community intelligence for WhatsApp groups. AMIVA analyzes exported chats on your phone to show participation, engagement, activities and community health, with an optional AI assistant. iPhone and Android; an account is optional.',
     },
     hero: {
         titleLead: 'Community intelligence for',
         titleMark: 'WhatsApp groups.',
         lead: 'See who participates, what’s planned, and who went quiet, using a chat export on your phone.',
-        trust: ['No account needed', 'No bots in your groups', 'Local-first analytics'],
+        trust: ['Analyze a WhatsApp export', 'Account optional', 'Analytics run on your phone'],
         phoneLabel: 'AMIVA on an iPhone showing the Activity feed with an event found in a fictional WhatsApp group export.',
     },
     problem: {
@@ -62,7 +62,7 @@ const en: HomeCopy = {
         phoneLabel: 'AMIVA screens for each feature, with fictional data.',
         items: [
             { id: 'participation', title: 'Participation', verdict: 'Ana starts 4 out of 10 conversations.', body: 'Understand who participates and how: messages, who starts conversations, who gets mentioned and how fast people reply.', points: ['Member directory and ranking', 'Who starts and who replies', 'Each person’s trend over time'] },
-            { id: 'engagement', title: 'Engagement', verdict: 'Juan hasn’t written in 21 days.', body: 'See whose participation is declining. Active: wrote in the last 14 days. At risk: 15 to 30 days. Inactive: longer. AMIVA sees who writes, not who reads: it gives context, not a verdict.', points: ['Status for each person', 'Silence alerts', 'Compare any two periods'] },
+            { id: 'engagement', title: 'Engagement', verdict: 'Juan hasn’t written in 21 days.', body: 'See whose participation is declining. Active: wrote in the last 14 days. At risk: 15 to 30 days. Inactive: longer. AMIVA measures observable message activity over time.', points: ['Status for each person', 'Silence alerts', 'Compare any two periods'] },
             { id: 'activities', title: 'Activities', verdict: 'Parents’ meeting on Thursday: 18 confirmed.', body: 'A timeline of what the group organized: events marked as proposed, confirmed or past, who confirmed, announcements, commitments, recurring topics and the questions that keep coming back. Read from the text: check before acting.', points: ['Proposed, confirmed or past', 'Announcements and commitments', 'Topics and recurring questions'] },
             { id: 'health', title: 'Community health', verdict: 'Health 78 out of 100, up 4.', body: 'A 0–100 score built from how many people are active, how many went quiet and how much each person takes part. Plus activity by day and hour, and goals for what the group is for, with AMIVA AI suggesting the first ones.', points: ['Score you can explain', 'Goals for each group', 'History of every analysis'] },
             { id: 'multi', title: 'Multiple communities', verdict: 'Rosa moved from one group to another.', body: 'Analyze several groups and see each person across all of them: where they are active and where they went quiet.', points: ['One person across groups', 'Moves between groups', 'Group-by-group comparison'] },
@@ -76,7 +76,7 @@ const en: HomeCopy = {
         caseTitle: 'A group’s plans, in one timeline',
         caseBody: 'Events are marked as proposed, confirmed or past. Check the source messages before sharing details or acting on an item.',
         phoneLabel: 'Illustrative AMIVA events screen showing a group timeline with proposals and confirmations.',
-        note: 'No bots. No account needed. No need to change how your community communicates.',
+        note: 'Your group keeps using WhatsApp as usual. An account is optional.',
     },
     ai: {
         id: 'ai',
@@ -90,7 +90,7 @@ const en: HomeCopy = {
         ],
         disclosure: {
             title: 'How AMIVA AI works',
-            body: 'AMIVA AI needs internet and uses an external AI provider. It asks for your permission the first time. It sends your question and statistics from your analysis, with names replaced by aliases on your phone. Your messages are not sent. The rest of AMIVA works without it.',
+            body: 'AMIVA AI needs internet and uses an external AI provider. It asks for your permission the first time. With consent, it sends your question and analysis statistics with names replaced by aliases. Core analytics stay on your phone.',
         },
     },
     privacy: {
@@ -102,9 +102,9 @@ const en: HomeCopy = {
             tag: 'Always',
             items: [
                 'The chat is analyzed on the device.',
-                'Conversation histories are not uploaded for analytics.',
+                'Conversation histories stay on your phone during analytics.',
                 'Analytics work in airplane mode.',
-                'No account needed. An optional account backs up only group-level figures, never anyone’s individual data.',
+                'An optional account backs up group-level figures; individual data stays on your phone.',
                 'Delete an analysis and it’s gone.',
             ],
         },
@@ -113,12 +113,12 @@ const en: HomeCopy = {
             tag: 'Optional',
             items: [
                 'It needs an internet connection.',
-                'Your question and statistics from your analysis go to an external AI provider, with names replaced by aliases.',
-                'Your messages are not sent. It asks for permission first.',
+                'With your permission, AMIVA AI sends your question and aliased analysis statistics to an external AI provider.',
+                'Chat messages stay on your phone.',
                 'You can always tell when a feature uses the cloud.',
             ],
         },
-        group: 'Nobody in the group finds out: AMIVA doesn’t join the group or send messages. It only reads the export you make.',
+        group: 'AMIVA reads the export you choose while your group keeps using WhatsApp as usual.',
         more: { href: '/privacy', label: 'Read the privacy policy' },
     },
     useCases: {
@@ -146,13 +146,13 @@ const en: HomeCopy = {
 const es: HomeCopy = {
     meta: {
         title: 'AMIVA: inteligencia comunitaria para grupos de WhatsApp',
-        description: 'Entiende tus comunidades, no solo tus mensajes. AMIVA analiza en tu teléfono la exportación de tus grupos de WhatsApp: participación, desconexión, actividades y salud de la comunidad, con un asistente de IA opcional. iPhone y Android, sin cuenta.',
+        description: 'Inteligencia comunitaria para grupos de WhatsApp. AMIVA analiza en tu teléfono las exportaciones para mostrar participación, compromiso, actividades y salud de la comunidad, con un asistente de IA opcional. iPhone y Android; la cuenta es opcional.',
     },
     hero: {
         titleLead: 'Inteligencia comunitaria para',
         titleMark: 'grupos de WhatsApp.',
         lead: 'Mira quién participa, qué se organiza y quién dejó de escribir, desde una exportación que analizas en tu teléfono.',
-        trust: ['Sin cuenta obligatoria', 'Sin bots en tus grupos', 'Analítica local primero'],
+        trust: ['Analiza una exportación de WhatsApp', 'Cuenta opcional', 'Analítica en tu teléfono'],
         phoneLabel: 'AMIVA en un iPhone mostrando Actividad, con un evento detectado en la exportación de un grupo ficticio de WhatsApp.',
     },
     problem: {
@@ -177,7 +177,7 @@ const es: HomeCopy = {
         phoneLabel: 'Pantallas de AMIVA para cada función, con datos ficticios.',
         items: [
             { id: 'participation', title: 'Participación', verdict: 'Ana inicia 4 de cada 10 conversaciones.', body: 'Entiende quién participa y cómo: mensajes, quién arranca las conversaciones, a quién mencionan y cuánto tardan en responder.', points: ['Directorio y ranking de miembros', 'Quién arranca y quién responde', 'La tendencia de cada persona'] },
-            { id: 'engagement', title: 'Compromiso', verdict: 'Juan no escribe hace 21 días.', body: 'Ve quién está participando menos. Activo: escribió en los últimos 14 días. En riesgo: de 15 a 30 días. Inactivo: más. AMIVA ve quién escribe, no quién lee: da contexto, no un veredicto.', points: ['Estado de cada persona', 'Alertas de silencio', 'Compara dos períodos'] },
+            { id: 'engagement', title: 'Compromiso', verdict: 'Juan no escribe hace 21 días.', body: 'Ve quién está participando menos. Activo: escribió en los últimos 14 días. En riesgo: de 15 a 30 días. Inactivo: más tiempo. AMIVA mide la actividad observable de mensajes a lo largo del tiempo.', points: ['Estado de cada persona', 'Alertas de silencio', 'Compara dos períodos'] },
             { id: 'activities', title: 'Actividades', verdict: 'Reunión de padres el jueves: 18 confirmaron.', body: 'Una línea de tiempo de lo que organizó el grupo: eventos marcados como propuestos, confirmados o pasados, quién confirmó, anuncios, compromisos, temas y las preguntas que siempre vuelven. Leído del texto: revísalo antes de actuar.', points: ['Propuesto, confirmado o pasado', 'Anuncios y compromisos', 'Temas y preguntas que se repiten'] },
             { id: 'health', title: 'Salud de la comunidad', verdict: 'Salud 78 de 100, sube 4.', body: 'Un puntaje de 0 a 100 que sale de cuántos están activos, cuántos se quedaron callados y cuánto participa cada uno. Además, la actividad por día y hora, y objetivos para lo que el grupo busca, con los primeros sugeridos por AMIVA AI.', points: ['Puntaje que se puede explicar', 'Objetivos por grupo', 'Historial de cada análisis'] },
             { id: 'multi', title: 'Varias comunidades', verdict: 'Rosa se pasó de un grupo a otro.', body: 'Analiza varios grupos y ve a cada persona en todos ellos: dónde está activa y dónde se quedó callada.', points: ['Una persona en todos tus grupos', 'Quién se mudó de grupo', 'Comparación grupo por grupo'] },
@@ -192,7 +192,7 @@ const es: HomeCopy = {
         caseTitle: 'Los planes del grupo, en una línea de tiempo',
         caseBody: 'Los eventos aparecen como propuestos, confirmados o pasados. Revisa los mensajes de origen antes de compartir detalles o actuar.',
         phoneLabel: 'Pantalla ilustrativa de actividades de AMIVA con una línea de tiempo y confirmaciones.',
-        note: 'Sin bots. Sin cuenta obligatoria. Sin cambiar cómo se comunica tu comunidad.',
+        note: 'Tu grupo sigue usando WhatsApp como siempre. La cuenta es opcional.',
     },
     ai: {
         id: 'ia',
@@ -206,7 +206,7 @@ const es: HomeCopy = {
         ],
         disclosure: {
             title: 'Cómo funciona AMIVA AI',
-            body: 'AMIVA AI necesita internet y usa un proveedor externo de IA. Te pide permiso la primera vez. Envía tu pregunta y estadísticas de tu análisis, con los nombres cambiados por alias en tu teléfono. Tus mensajes no se envían. El resto de AMIVA funciona sin ella.',
+            body: 'AMIVA AI necesita internet y usa un proveedor externo de IA. Te pide permiso la primera vez. Con tu permiso, envía tu pregunta y estadísticas del análisis con los nombres cambiados por alias. La analítica principal sigue en tu teléfono.',
         },
     },
     privacy: {
@@ -218,9 +218,9 @@ const es: HomeCopy = {
             tag: 'Siempre',
             items: [
                 'El chat se analiza en el dispositivo.',
-                'El historial no se sube para la analítica.',
+                'El historial de conversación permanece en tu teléfono durante la analítica.',
                 'La analítica funciona en modo avión.',
-                'No necesitas cuenta. Si creas una, respalda solo cifras del grupo, nunca datos de una persona.',
+                'La cuenta es opcional y respalda solo cifras del grupo; los datos individuales se quedan en tu teléfono.',
                 'Borras un análisis y se va.',
             ],
         },
@@ -229,12 +229,12 @@ const es: HomeCopy = {
             tag: 'Opcional',
             items: [
                 'Necesita conexión a internet.',
-                'Tu pregunta y estadísticas de tu análisis van a un proveedor externo de IA, con los nombres cambiados por alias.',
-                'Tus mensajes no se envían. Te pide permiso antes.',
+                'Con tu permiso, AMIVA AI envía tu pregunta y estadísticas del análisis con los nombres cambiados por alias a un proveedor externo.',
+                'Los mensajes del chat permanecen en tu teléfono.',
                 'Siempre sabes cuándo una función usa la nube.',
             ],
         },
-        group: 'Nadie del grupo se entera: AMIVA no entra al grupo ni manda mensajes. Solo lee la exportación que tú haces.',
+        group: 'AMIVA lee la exportación que eliges mientras tu grupo sigue usando WhatsApp como siempre.',
         more: { href: '/es/privacidad', label: 'Lee la política de privacidad' },
     },
     useCases: {
