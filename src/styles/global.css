@@ -66,8 +66,8 @@ strong { font-weight: 600; }
     border-radius: 6px; padding: 0.1em 0.4em; color: var(--ink);
 }
 .prose blockquote {
-    border-left: 3px solid var(--green-600); padding: var(--space-2) var(--space-4);
-    background: var(--mint-50); border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    /* Resumen destacado por tamaño de letra, sin franja de color al costado. */
+    margin: 0; font-size: var(--text-lg); line-height: 1.55; color: var(--ink);
 }
 .prose table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
 .prose th, .prose td { text-align: left; padding: var(--space-3); border-bottom: 1px solid var(--line); vertical-align: top; }
