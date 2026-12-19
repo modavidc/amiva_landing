@@ -40,7 +40,7 @@ const en: HomeCopy = {
         phoneLabel: 'AMIVA on an iPhone showing the Activity feed with an event found in a fictional WhatsApp group export.',
     },
     problem: {
-        title: 'Your community has a lot to say. Are you keeping up?',
+        title: 'In a 200-person group, the message that matters scrolls away in an hour.',
         lead: 'Important activities, member participation and changes in engagement get buried in everyday conversations. AMIVA helps you see the bigger picture without reading every message.',
         pains: [
             { title: 'Members drift away quietly', body: 'Someone who always showed up stops writing. By the time you notice, they have left the group.' },
@@ -55,7 +55,7 @@ const en: HomeCopy = {
     },
     features: {
         id: 'features',
-        title: 'Everything happening in your community, in perspective.',
+        title: 'Six questions AMIVA answers about each group.',
         lead: 'Each screen answers a concrete question with a name, a number or a date, and every finding links back to the message it came from.',
         tabsLabel: 'Features',
         seeAll: { href: '/features', label: 'See everything it measures' },
@@ -80,7 +80,7 @@ const en: HomeCopy = {
     },
     ai: {
         id: 'ai',
-        title: 'Your community data. Your questions. AI-powered insights.',
+        title: 'Ask why participation dropped and see the numbers behind the answer.',
         lead: 'Explore participation, investigate trends and understand what’s happening through natural-language questions.',
         phoneLabel: 'AMIVA AI on an iPhone: a question about why participation dropped, answered with measured data, an interpretation and a suggestion.',
         points: [
@@ -95,7 +95,7 @@ const en: HomeCopy = {
     },
     privacy: {
         id: 'privacy',
-        title: 'Local-first analytics. Transparent AI.',
+        title: 'What stays on your phone, and what AMIVA AI sends.',
         lead: 'You know at all times what stays on your phone and what is sent to answer a question.',
         local: {
             title: 'On your phone',
@@ -123,7 +123,7 @@ const en: HomeCopy = {
     },
     useCases: {
         id: 'use-cases',
-        title: 'Built for communities of all kinds.',
+        title: 'What AMIVA shows in five kinds of groups.',
         lead: 'What AMIVA would show you in each one, with fictional data.',
         items: [
             { title: 'Sports teams', who: 'Amateur teams, volleyball, clubs and recreational groups.', example: 'Saturday’s list filled up in 2 h 14 min.' },
@@ -135,7 +135,7 @@ const en: HomeCopy = {
     },
     cta: {
         id: 'download',
-        title: 'Understand the communities you care about.',
+        title: 'Find out who went quiet in your group this month.',
         lead: 'Get a clearer picture of participation, engagement and everything happening in your WhatsApp groups.',
         note: 'For iPhone and Android, in English and Spanish.',
         contact: 'Questions? Write to us',
@@ -156,7 +156,7 @@ const es: HomeCopy = {
         phoneLabel: 'AMIVA en un iPhone mostrando Actividad, con un evento detectado en la exportación de un grupo ficticio de WhatsApp.',
     },
     problem: {
-        title: 'Tu comunidad tiene mucho que decir. ¿Estás al día?',
+        title: 'En un grupo de 200, el mensaje importante se pierde en una hora.',
         lead: 'Las actividades importantes, la participación y los cambios de compromiso quedan enterrados en la conversación de todos los días. AMIVA te muestra el panorama sin leer cada mensaje.',
         pains: [
             { title: 'La gente se aleja en silencio', body: 'Alguien que siempre estaba deja de escribir. Cuando lo notas, ya se salió del grupo.' },
@@ -171,7 +171,7 @@ const es: HomeCopy = {
     },
     features: {
         id: 'funciones',
-        title: 'Todo lo que pasa en tu comunidad, en perspectiva.',
+        title: 'Seis preguntas que AMIVA responde de cada grupo.',
         lead: 'Cada pantalla responde una pregunta concreta con un nombre, un número o una fecha, y cada hallazgo te lleva al mensaje del que salió.',
         tabsLabel: 'Funciones',
         phoneLabel: 'Pantallas de AMIVA para cada función, con datos ficticios.',
@@ -196,7 +196,7 @@ const es: HomeCopy = {
     },
     ai: {
         id: 'ia',
-        title: 'Los datos de tu comunidad. Tus preguntas. Respuestas con IA.',
+        title: 'Pregunta por qué bajó la participación y mira los números detrás.',
         lead: 'Explora la participación, investiga tendencias y entiende qué está pasando con preguntas en lenguaje natural.',
         phoneLabel: 'AMIVA AI en un iPhone: una pregunta sobre por qué bajó la participación, respondida con datos medidos, una interpretación y una sugerencia.',
         points: [
@@ -211,7 +211,7 @@ const es: HomeCopy = {
     },
     privacy: {
         id: 'privacidad',
-        title: 'Analítica local primero. IA transparente.',
+        title: 'Qué se queda en tu teléfono y qué envía AMIVA AI.',
         lead: 'Sabes en todo momento qué se queda en tu teléfono y qué se envía para responder una pregunta.',
         local: {
             title: 'En tu teléfono',
@@ -239,7 +239,7 @@ const es: HomeCopy = {
     },
     useCases: {
         id: 'comunidades',
-        title: 'Hecho para todo tipo de comunidades.',
+        title: 'Qué muestra AMIVA en cinco tipos de grupos.',
         lead: 'Lo que AMIVA te mostraría en cada una, con datos ficticios.',
         items: [
             { title: 'Equipos deportivos', who: 'Equipos amateur, vóley, clubes y grupos recreativos.', example: 'La lista del sábado se llenó en 2 h 14 min.' },
@@ -251,7 +251,7 @@ const es: HomeCopy = {
     },
     cta: {
         id: 'descargar',
-        title: 'Entiende las comunidades que te importan.',
+        title: 'Descubre quién dejó de escribir en tu grupo este mes.',
         lead: 'Ten una imagen más clara de la participación, el compromiso y todo lo que pasa en tus grupos de WhatsApp.',
         note: 'Para iPhone y Android, en español e inglés.',
         contact: '¿Dudas? Escríbenos',
